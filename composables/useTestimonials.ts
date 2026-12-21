@@ -6,33 +6,33 @@ import type { Testimonial } from '~/types/testimonial'
 const testimonials: Testimonial[] = [
   {
     id: 'PolyUnity',
-    logoUrl: null,
     quote:
       'Sharif photography is able to capture genuine energy and emotion, with an unmatched gift for candid storytelling.',
     name: 'Jacqueline Lee',
     title: 'CEO at PolyUnity',
     heroImageUrl: '/gallery/Portraits/DSC01897-ARW_DxO_DeepPRIMEXD@thumb.webp',
     heroImageAlt: 'Portrait of Jacqueline Lee',
+    heroImagePlaceholder: '/gallery/Portraits/DSC01897-ARW_DxO_DeepPRIMEXD@placeholder.webp',
   },
   {
     id: 'keyin-college',
-    logoUrl: null,
     quote:
       'Two years later, grads still use the LinkedIn headshots Sharif took at our event.',
     name: 'Jessica Noseworthy',
     title: 'Manager, Events & Strategic Partnerships at Keyin College',
     heroImageUrl: '/gallery/Events/DSC00247@thumb.webp',
     heroImageAlt: 'LinkedIn headshot from a Keyin College event photographed by Sharif',
+    heroImagePlaceholder: '/gallery/Events/DSC00247@placeholder.webp',
   },
   {
     id: 'Arcade-Knights',
-    logoUrl: null,
     quote:
       'I had Sharif shoot Arcade Knights at several venues, he nailed it every time!',
     name: 'Dean Parsons',
     title: 'Arcade Knights',
     heroImageUrl: '/gallery/Portraits/DSC00011-2@thumb.webp',
     heroImageAlt: 'Event portrait of Dean Parsons at Arcade Knights photographed by Sharif',
+    heroImagePlaceholder: '/gallery/Portraits/DSC00011-2@placeholder.webp',
   },
 ]
 
