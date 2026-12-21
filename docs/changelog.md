@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-12-21 — Take down "Web & Analytics" service page
+
+- **Summary**: Removed the `/services/web-development` route and its nav entries. The page is being taken down for work and will be replaced with a new page.
+- **Changes**:
+  - `pages/services/web-development.vue`: deleted (route removed).
+  - `components/layout/SiteHeader.vue`: removed "Web & Analytics" from `servicesLinks`.
+  - `components/layout/SiteNav.vue`: removed "Web & Analytics" from `servicesLinks`.
+- **Files touched**: `pages/services/web-development.vue`, `components/layout/SiteHeader.vue`, `components/layout/SiteNav.vue`, `docs/changelog.md`
+
+## 2026-09-08 — Testimonial card: restore hero blur background (drop logo)
+
+- **Summary**: Restored the hero-style blur-fill background on the testimonial image box (blurred `@placeholder` backdrop + `object-contain` foreground) and removed the client logo. Re-added `heroImagePlaceholder` to the type/data; removed `logoUrl`.
+- **Changes**:
+  - `components/TestimonialCard.vue`: image box uses `bg-gray-900` + blurred `backgroundImage` (`blur(30px) brightness(0.5) scale(1.25)`) + `object-contain`; removed the logo `<NuxtImg>`.
+  - `types/testimonial.ts`: removed `logoUrl`, added `heroImagePlaceholder: string | null`.
+  - `composables/useTestimonials.ts`: removed `logoUrl`, added `heroImagePlaceholder` per entry.
+  - `composables/useTestimonials.test.ts`: updated image-path assertions and added `heroImagePlaceholder`.
+- **Files touched**: `components/TestimonialCard.vue`, `types/testimonial.ts`, `composables/useTestimonials.ts`, `composables/useTestimonials.test.ts`, `docs/changelog.md`
+- **Verification**: `npm run lint`, `npm run typecheck`, `npm run test` (4/4), and `npm run generate` (16 routes) pass; prerendered HTML confirms the blurred placeholder backdrop + `object-contain` and no `/photos/Logo/` references.
+
 ## 2026-09-08 — Site-wide floating card shadows
 
 - **Summary**: Raised card elevation site-wide for a consistent "floating" look using two new soft shadow tokens, with a hover lift/deepen on interactive cards.
