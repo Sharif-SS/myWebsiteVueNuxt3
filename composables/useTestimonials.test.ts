@@ -19,9 +19,9 @@ describe('useTestimonials', () => {
       expect(t.quote.length).toBeGreaterThan(20)
       expect(t.name).toBeTruthy()
       expect(t.title).toBeTruthy()
-      expect(t.heroImageUrl).toMatch(/^\/gallery\/.+@full\.webp$/)
+      expect(t.heroImageUrl).toMatch(/^\/gallery\/.+@thumb\.webp$/)
+      expect(t.heroImagePlaceholder).toMatch(/^\/gallery\/.+@placeholder\.webp$/)
       expect(t.heroImageAlt).toBeTruthy()
-      expect('logoUrl' in t).toBe(true) // nullable-by-design field present
     }
   })
 

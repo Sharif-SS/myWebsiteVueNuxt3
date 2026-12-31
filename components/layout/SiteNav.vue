@@ -18,7 +18,6 @@ const navItems = [
 
 const servicesLinks = [
   { label: 'Host & MC', to: '/services/event-mc', icon: 'mdi:microphone' },
-  { label: 'Web & Analytics', to: '/services/web-development', icon: 'mdi:code-tags' },
 ]
 
 const servicesOpen = ref(false)

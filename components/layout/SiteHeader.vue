@@ -26,7 +26,6 @@ const navLinks = [
 
 const servicesLinks = [
   { label: 'Host & MC', to: '/services/event-mc' },
-  { label: 'Web & Analytics', to: '/services/web-development' },
 ]
 
 const servicesOpen = ref(false)

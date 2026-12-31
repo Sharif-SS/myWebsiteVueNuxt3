@@ -32,25 +32,24 @@ onBeforeUnmount(() => quoteResizeObserver?.disconnect())
   <article
     class="flex w-full flex-col gap-0 sm:h-[clamp(220px,20vw,250px)] sm:flex-row"
   >
-    <div class="relative aspect-[4/5] w-full shrink-0 overflow-hidden rounded-t-xl bg-gray-200 sm:h-full sm:w-auto sm:rounded-l-xl sm:rounded-t-none">
+    <div class="relative aspect-[4/5] w-full shrink-0 overflow-hidden rounded-t-xl bg-gray-900 sm:h-full sm:w-auto sm:rounded-l-xl sm:rounded-t-none">
+      <div class="absolute inset-0 overflow-hidden">
+        <div
+          class="w-full h-full bg-gray-900"
+          :style="testimonial.heroImagePlaceholder ? { backgroundImage: `url(${testimonial.heroImagePlaceholder})`, backgroundSize: 'cover', backgroundPosition: 'center', filter: 'blur(30px) brightness(0.5)', transform: 'scale(1.25)' } : undefined"
+          aria-hidden="true"
+        />
+      </div>
       <img
         :src="testimonial.heroImageUrl"
         :alt="testimonial.heroImageAlt"
-        class="absolute inset-0 h-full w-full object-cover"
+        class="relative z-10 w-full h-full object-contain"
         loading="lazy"
         decoding="async"
       >
     </div>
 
     <div class="relative flex w-full flex-col rounded-b-xl border border-gray-200 bg-white p-4 pt-10 shadow-float sm:h-full sm:w-auto sm:min-w-[280px] sm:max-w-[360px] sm:rounded-r-xl sm:rounded-b-none sm:p-5 sm:pt-10">
-      <NuxtImg
-        v-if="testimonial.logoUrl"
-        :src="testimonial.logoUrl"
-        :alt="`${testimonial.name} logo`"
-        class="mb-3 h-6 w-auto"
-        loading="lazy"
-      />
-
       <div>
         <span
           class="absolute -top-4 left-4 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-accent text-2xl font-bold leading-none text-gray-900 shadow-sm ring-4 ring-white"
